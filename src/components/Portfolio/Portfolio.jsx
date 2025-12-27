@@ -42,12 +42,12 @@ const Portfolio = () => {
 
 
   return (
-    <div className='text-white '>
+    <div className='text-white relative '>
 
-      <div className='text-center text-6xl p-6 text-yellow-600 font-medium'>Featured Section</div>
-      <div className='line w-[80vw] bg-white mx-35 h-3 flex justify-center'></div>
+      <div className='text-center text-6xl p-6 text-yellow-600 font-medium sticky'>Featured Section</div>
+      <div className='line w-[80vw] bg-white mx-35 h-3 flex justify-center sticky'></div>
 
-      <div className="h-[80vh] overflow-y-scroll snap-y snap-mandatory px-12">
+      <div className="snap-y snap-mandatory ">
         {items.map((item) => (
           <div key={item.id} className="snap-center py-10">
             <Single item={item} />
